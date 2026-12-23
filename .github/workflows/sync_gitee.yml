@@ -18,7 +18,7 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
           set -e
-          code=$(curl -s -o /dev/null -w "%{http_code}" "https://gitee.com/api/v5/repos/你的gitee用户名/26shixi-hanjia02?access_token=${GITEE_TOKEN}")
+          code=$(curl -s -o /dev/null -w "%{http_code}" "https://gitee.com/api/v5/repos/lorenzo_1/26shixi-hanjia02?access_token=${GITEE_TOKEN}")
           if [ "$code" = "200" ]; then
             echo "Gitee 仓库已存在，跳过创建"
           elif [ "$code" = "404" ]; then
@@ -40,9 +40,7 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
           set -e
-          git remote add gitee "https://你的gitee用户名:${GITEE_TOKEN}@gitee.com/你的gitee用户名/26shixi-hanjia02.git"
-          # 推送全部分支和标签（--mirror会把refs/remotes/*也推过去，Gitee会拒绝隐藏引用）
+          git remote add gitee "https://lorenzo_1:${GITEE_TOKEN}@gitee.com/lorenzo_1/26shixi-hanjia02.git"
           git push gitee "refs/heads/*:refs/heads/*" "refs/tags/*:refs/tags/*"
-          # 把 Gitee 默认分支设为 main（失败不影响同步）
-          curl -s -X PATCH "https://gitee.com/api/v5/repos/你的gitee用户名/26shixi-hanjia02" \
+          curl -s -X PATCH "https://gitee.com/api/v5/repos/lorenzo_1/26shixi-hanjia02" \
           -d "access_token=${GITEE_TOKEN}" -d "default_branch=main" >/dev/null || true
