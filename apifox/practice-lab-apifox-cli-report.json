@@ -1,0 +1,349 @@
+{
+  "result": {
+    "stats": {
+      "steps": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {},
+      "scripts": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "socketRequests": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 6,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "timings": {
+      "responseTime": 295,
+      "responseAverage": 75.1111111111111,
+      "responseMin": 51,
+      "responseMax": 124,
+      "responseSd": 54.41087400397593,
+      "dnsAverage": 0,
+      "dnsMin": 0,
+      "dnsMax": 0,
+      "dnsSd": 0,
+      "firstByteAverage": 0,
+      "firstByteMin": 0,
+      "firstByteMax": 0,
+      "firstByteSd": 0,
+      "started": 1797928363842,
+      "completed": 1797928364779
+    },
+    "transfers": {
+      "responseTotal": 219
+    },
+    "failures": [],
+    "stepTree": [
+      {
+        "ref": "35ea2c2b-1ec7-4ba2-ae13-c7204645aec7",
+        "type": "http"
+      },
+      {
+        "ref": "8939eba2-7b55-4ba8-b3fe-64dee68ff41d",
+        "type": "http"
+      },
+      {
+        "ref": "3642c199-bf87-42e3-a9f1-501a97995c50",
+        "type": "http"
+      }
+    ],
+    "error": null
+  },
+  "isTestFlowControl": false,
+  "run": {
+    "stats": {
+      "steps": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {},
+      "scripts": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "socketRequests": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 6,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 3,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "timings": {
+      "responseTime": 295,
+      "responseAverage": 75.1111111111111,
+      "responseMin": 51,
+      "responseMax": 124,
+      "responseSd": 54.41087400397593,
+      "dnsAverage": 0,
+      "dnsMin": 0,
+      "dnsMax": 0,
+      "dnsSd": 0,
+      "firstByteAverage": 0,
+      "firstByteMin": 0,
+      "firstByteMax": 0,
+      "firstByteSd": 0,
+      "started": 1797928363842,
+      "completed": 1797928364779
+    },
+    "transfers": {
+      "responseTotal": 219
+    },
+    "failures": [],
+    "stepTree": [
+      {
+        "ref": "35ea2c2b-1ec7-4ba2-ae13-c7204645aec7",
+        "type": "http"
+      },
+      {
+        "ref": "8939eba2-7b55-4ba8-b3fe-64dee68ff41d",
+        "type": "http"
+      },
+      {
+        "ref": "3642c199-bf87-42e3-a9f1-501a97995c50",
+        "type": "http"
+      }
+    ],
+    "error": null
+  },
+  "options": {
+    "reporters": [
+      "cli",
+      "json"
+    ],
+    "outDir": "D:\\code.java\\Programs1\\12.21text\\target\\apifox-official-run",
+    "outFile": "practice-lab-raw",
+    "delayRequest": 0,
+    "timeoutRequest": 0,
+    "timeoutScript": 0,
+    "globalVar": [],
+    "envVar": [
+      {
+        "key": "studentUser",
+        "value": "<redacted>"
+      },
+      {
+        "key": "studentPass",
+        "value": "<redacted>"
+      },
+      {
+        "key": "wrongPassword",
+        "value": "<redacted>"
+      }
+    ],
+    "color": "off",
+    "allowSecuritySensitiveActions": true,
+    "bigint": false,
+    "lang": "zh",
+    "disableRejectUnauthorized": false,
+    "bigintLegacy": false,
+    "maxRetries": 3,
+    "enableBigInt": false,
+    "apiBaseUrl": "https://api.apifox.com",
+    "reporterOptions": {},
+    "reporter": {
+      "cli": {},
+      "json": {}
+    },
+    "originalOutFile": "practice-lab-raw",
+    "accessToken": null,
+    "apifoxVersion": "2.2.12",
+    "environment": {},
+    "globals": {},
+    "teamGlobals": {}
+  },
+  "collection": {
+    "apifoxCli": "1.1.0",
+    "info": {
+      "name": "实践实验室 · 学生列表接口验证"
+    },
+    "item": [
+      {
+        "name": "学生查询接口（GET /api/admin/students）",
+        "item": [
+          {
+            "id": "practice-student-unauthorized",
+            "name": "01 未认证访问被拒绝（期望 401）",
+            "type": "http",
+            "metaInfo": {
+              "type": "http"
+            },
+            "request": {
+              "method": "GET",
+              "url": "http://127.0.0.1:8080/api/admin/students"
+            },
+            "responseDefinition": {
+              "code": 401
+            },
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "type": "text/javascript",
+                  "exec": [
+                    "pm.test('返回 Basic 认证质询', function () {",
+                    "  pm.expect(pm.response.headers.get('WWW-Authenticate')).to.include('Basic');",
+                    "});"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "practice-student-wrong-password",
+            "name": "02 错误密码被拒绝（期望 401）",
+            "type": "http",
+            "metaInfo": {
+              "type": "http"
+            },
+            "request": {
+              "method": "GET",
+              "url": "http://{{studentUser}}:{{wrongPassword}}@127.0.0.1:8080/api/admin/students"
+            },
+            "responseDefinition": {
+              "code": 401
+            },
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "type": "text/javascript",
+                  "exec": [
+                    "pm.test('错误凭据未获得访问权限', function () {",
+                    "  pm.expect(pm.response.headers.get('WWW-Authenticate')).to.include('Basic');",
+                    "});"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "practice-student-list",
+            "name": "03 认证查询学生列表（期望 200）",
+            "type": "http",
+            "metaInfo": {
+              "type": "http"
+            },
+            "request": {
+              "method": "GET",
+              "url": "http://{{studentUser}}:{{studentPass}}@127.0.0.1:8080/api/admin/students"
+            },
+            "responseDefinition": {
+              "code": 200,
+              "contentType": "json"
+            },
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "type": "text/javascript",
+                  "exec": [
+                    "const students = pm.response.json();",
+                    "pm.test('HTTP 200 且响应为 JSON', function () {",
+                    "  pm.expect(pm.response.code).to.equal(200);",
+                    "  pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json');",
+                    "});",
+                    "pm.test('返回两条学生记录且标识正确', function () {",
+                    "  pm.expect(students).to.be.an('array');",
+                    "  pm.expect(students).to.have.lengthOf(2);",
+                    "  pm.expect(students.map(s => s.id)).to.eql([1, 2]);",
+                    "  pm.expect(students.map(s => s.studentNo)).to.eql(['20261222001', '20261222002']);",
+                    "});",
+                    "pm.test('姓名与班级字段正确', function () {",
+                    "  pm.expect(students.map(s => s.name)).to.eql(['张三', '李四']);",
+                    "  pm.expect(students.map(s => s.gender)).to.eql([1, 2]);",
+                    "  pm.expect(students.map(s => s.classId)).to.eql([1, 1]);",
+                    "});",
+                    "pm.test('手机号与成绩字段正确', function () {",
+                    "  pm.expect(students.map(s => s.phone)).to.eql(['13800000001', '13800000002']);",
+                    "  pm.expect(students.map(s => s.score)).to.eql([92.5, 88]);",
+                    "});"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reportExtra": {},
+    "runnerId": "e1d6bb9a-8d1b-4505-964d-14e6ed0bc58c",
+    "name": "实践实验室 · 学生列表接口验证"
+  }
+}

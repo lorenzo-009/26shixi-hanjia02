@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.practice.platform.mapper.StudentMapper">
+
+    <select id="findAll" resultType="com.practice.platform.entity.Student">
+        SELECT id, student_no, name, gender, class_id, phone, score, password
+        FROM t_student
+        ORDER BY id ASC
+    </select>
+
+    <select id="findByStudentNo" resultType="com.practice.platform.entity.Student">
+        SELECT id, student_no, name, gender, class_id, phone, score, password
+        FROM t_student
+        WHERE student_no = #{studentNo}
+        LIMIT 1
+    </select>
+
+    <select id="findByPhone" resultType="com.practice.platform.entity.Student">
+        SELECT id, student_no, name, gender, class_id, phone, score, password
+        FROM t_student
+        WHERE phone = #{phone}
+    </select>
+
+    <select id="findById" resultType="com.practice.platform.entity.Student">
+        SELECT id, student_no, name, gender, class_id, phone, score, password
+        FROM t_student
+        WHERE id = #{id}
+        LIMIT 1
+    </select>
+
+    <!-- 练习库里姓名、班级、成绩目前仍是必填，注册最小闭环先写入占位值 -->
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO t_student (student_no, name, gender, class_id, phone, score, password)
+        VALUES (#{studentNo}, #{name}, #{gender}, #{classId}, #{phone}, #{score}, #{password})
+    </insert>
+
+    <update id="update">
+        UPDATE t_student
+        SET student_no = #{studentNo},
+            name = #{name},
+            gender = #{gender},
+            class_id = #{classId},
+            phone = #{phone},
+            score = #{score}
+        WHERE id = #{id}
+    </update>
+
+    <update id="updatePassword">
+        UPDATE t_student
+        SET password = #{password}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM t_student
+        WHERE id = #{id}
+    </delete>
+
+</mapper>

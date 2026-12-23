@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ed">
+  <meta name="description" content="智慧教育平台：学生名册、成绩统计与学籍档案管理。">
+  <title>智慧教育平台｜让每一次实践，都有迹可循</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/assets/landing.css">
+  <script src="/assets/landing.js" defer></script>
+  <link rel="stylesheet" href="/assets/refine.css">
+</head>
+<body class="landing-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.2 4.2L19 6.5"/></symbol>
+      <symbol id="i-badge-check" viewBox="0 0 24 24"><path d="m12 2 2.4 1.8 3-.1.9 2.9 2.3 1.9-1 2.9 1 2.9-2.3 1.9-.9 2.9-3-.1L12 22l-2.4-1.8-3 .1-.9-2.9-2.3-1.9 1-2.9-1-2.9 2.3-1.9.9-2.9 3 .1Z"/><path d="m8.5 12 2.4 2.4 4.7-5"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 4.8 4.8"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11m6 9V4m6 16v-6m5 6H2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.5 6.2 3.8 9.5 10 10-6.2.5-9.5 3.8-10 10-.5-6.2-3.8-9.5-10-10 6.2-.5 9.5-3.8 10-10Z"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.1 5.5-5.5 2.1 2.1-5.5Z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="#overview" aria-label="智慧教育平台首页">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="40" height="40">
+        <span><span class="brand-name">智慧教育平台</span><span class="brand-sub">SMART EDUCATION</span></span>
+      </a>
+      <nav class="landing-nav" aria-label="主导航">
+        <a href="#overview">认识平台</a>
+        <a href="#features">平台能力</a>
+        <a href="#journey">使用流程</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost nav-login" href="/login.html">登录</a>
+        <a class="btn btn-primary" href="/login.html?mode=register">创建学生账号
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="eyebrow">学生学务 · 名册与成绩</p>
+        <h1>
+          <span class="title-line">让每一次实践，</span>
+          <em>都有迹可循。</em>
+        </h1>
+        <p class="hero-lead">学生登录后查看名册与成绩，管理员维护学籍档案。所有页面读取同一份学籍数据，统计口径一致。</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="/login.html">登录学务台
+            <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#features">
+            <svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg> 探索平台
+          </a>
+        </div>
+        <ul class="hero-notes" aria-label="平台特点">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-badge-check"/></svg>名册与统计同源</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-badge-check"/></svg>会话隔离，退出即失效</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-badge-check"/></svg>桌面与移动端均可使用</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="智慧教育平台学习档案界面示意：一份带成绩环图的学生档案，周围环绕学生名册与会话隔离卡片">
+        <span class="art-blob blob-sage" aria-hidden="true"></span>
+        <span class="art-blob blob-gold" aria-hidden="true"></span>
+        <span class="art-orbit" aria-hidden="true"></span>
+        <span class="art-orbit-dot" aria-hidden="true"></span>
+        <span class="panel-glow" aria-hidden="true"></span>
+
+        <div class="profile-window">
+          <div class="window-top">
+            <span class="window-kicker">学生档案 · 界面示意</span>
+            <span class="live-pill">示例数据</span>
+          </div>
+          <div class="profile-head">
+            <span class="art-avatar">澄</span>
+            <div><h3>陈澄</h3><p>实践教学平台 · 学生档案示例</p></div>
+            <span class="status-stamp" aria-hidden="true"><svg class="icon"><use href="#i-badge-check"/></svg></span>
+          </div>
+          <div class="score-spot">
+            <div class="score-ring" aria-hidden="true"><div class="score-ring-inner"><strong>92.5</strong><span>成绩示例</span></div></div>
+            <div class="score-copy">
+              <span>本学期成绩</span>
+              <strong>成绩与班级，<br>一页看清。</strong>
+              <small><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>与名册同源计算</small>
+            </div>
+          </div>
+          <div class="micro-tags" aria-hidden="true"><span class="tag-mint">名册</span><span class="tag-sand">成绩</span><span class="tag-lilac">班级</span></div>
+        </div>
+
+        <div class="float-chip chip-roster">
+          <div class="mini-avatars" aria-hidden="true"><span>林</span><span>乔</span><span>陈</span></div>
+          <div><strong>学生名册</strong><small>按班级与成绩筛选</small></div>
+        </div>
+        <div class="float-chip chip-shield">
+          <span class="chip-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+          <div><strong>会话隔离</strong><small>学生与管理员分开登录</small></div>
+        </div>
+        <div class="float-chip chip-note" aria-hidden="true">
+          <div class="dot-row"><i></i><i></i><i></i><i></i><i></i></div>
+          <span>成绩分布</span>
+        </div>
+        <svg class="art-star star-one icon" aria-hidden="true"><use href="#i-spark"/></svg>
+        <svg class="art-star star-two icon" aria-hidden="true"><use href="#i-spark"/></svg>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <p class="eyebrow">平台能力</p>
+        <h2>名册、成绩与账号，<br>放在一处。</h2>
+        <p>学生端查看，管理端维护。每一项统计都由名册实时计算，不另设一套数字。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal" style="--delay:60ms">
+          <div class="feature-top">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <span class="feature-no">01 · 名册</span>
+          </div>
+          <h3>学生名册</h3>
+          <p>学号、姓名、班级、联系方式与成绩，在同一个视图里查看。</p>
+          <div class="feature-deco orbit-mini" aria-hidden="true"></div>
+        </article>
+        <article class="feature-card reveal" style="--delay:120ms">
+          <div class="feature-top">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+            <span class="feature-no">02 · 检索</span>
+          </div>
+          <h3>搜索与筛选</h3>
+          <p>按姓名、学号或手机号搜索，按班级、性别与成绩段筛选，并可排序导出。</p>
+          <div class="feature-deco lines-mini" aria-hidden="true"><i></i><i></i><i></i></div>
+        </article>
+        <article class="feature-card reveal" style="--delay:180ms">
+          <div class="feature-top">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+            <span class="feature-no">03 · 统计</span>
+          </div>
+          <h3>成绩统计</h3>
+          <p>平均分、优秀率与成绩分布由名册实时计算；未录成绩不计入均分，0 分为有效成绩。</p>
+          <div class="feature-deco orbit-mini" aria-hidden="true"></div>
+        </article>
+        <article class="feature-card reveal" style="--delay:120ms">
+          <div class="feature-top">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+            <span class="feature-no">04 · 账号</span>
+          </div>
+          <h3>学生账号</h3>
+          <p>学生自行创建账号，凭手机号与密码登录；退出后会话失效，管理员会话与学生会话相互隔离。</p>
+          <div class="steps-inline">
+            <span class="step-pill"><b>1</b>创建学生账号</span>
+            <span class="step-pill"><b>2</b>登录学务台</span>
+            <span class="step-pill"><b>3</b>查看名册与成绩</span>
+          </div>
+          <div class="export-art" aria-hidden="true">
+            <div class="sheet-stack"><span></span><span></span><span><svg class="icon"><use href="#i-file"/></svg></span></div>
+            <span class="export-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey" id="journey">
+      <div class="journey-panel reveal">
+        <div class="journey-intro">
+          <p class="eyebrow">使用流程</p>
+          <h2>三步进入<br>学务台。</h2>
+          <p>注册、登录、查看。流程只有三步。</p>
+          <span class="journey-quote">注册后自动登录；退出后需重新验证。</span>
+        </div>
+        <ol class="journey-steps">
+          <li class="journey-step">
+            <span class="step-n">01</span>
+            <div><strong>创建你的学生账号</strong><span>填写学号、手机号与密码，几秒钟完成注册并自动建立会话。</span></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </li>
+          <li class="journey-step">
+            <span class="step-n">02</span>
+            <div><strong>登录后查看名册</strong><span>学务台读取学籍库中的名册与成绩，统计随数据同步更新。</span></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </li>
+          <li class="journey-step">
+            <span class="step-n">03</span>
+            <div><strong>搜索、筛选与导出</strong><span>按条件筛选并导出当前结果；离开时退出登录，结束会话。</span></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="cta-panel reveal">
+        <p class="eyebrow">开始使用</p>
+        <h2>创建账号，<br>或直接登录。</h2>
+        <p>已有账号可直接登录学务台；没有账号，注册后即可进入。</p>
+        <div class="cta-actions">
+          <a class="btn btn-sun" href="/login.html?mode=register">创建学生账号
+            <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="/login.html">已有账号？登录</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand" href="#overview" aria-label="回到智慧教育平台顶部">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="34" height="34">
+        <span class="brand-name">智慧教育平台</span>
+      </a>
+      <p class="footer-copy">© 2026 智慧教育平台 · 学生名册与成绩管理</p>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="#features">平台能力</a>
+        <a href="#journey">使用流程</a>
+        <a href="/login.html">登录</a>
+        <a href="/login.html?mode=register">注册</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/refine.js" defer></script>
+</body>
+</html>

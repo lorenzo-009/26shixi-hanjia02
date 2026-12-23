@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ed">
+  <meta name="description" content="登录或创建知屿学务学生账号，凭手机号和密码进入你的学务空间。">
+  <title>登录与注册｜知屿学务</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/assets/auth.css">
+  <script src="/assets/auth.js" defer></script>
+</head>
+<body class="auth-page">
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18h3"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="11.5" r="2"/><path d="M5.5 16c.6-1.2 1.8-1.8 3-1.8s2.4.6 3 1.8M14 10h4M14 14h3"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.6 5.1A10.7 10.7 0 0 1 12 5c6.5 0 10 7 10 7a18 18 0 0 1-3.1 4.1M6.3 6.3C3.5 8.2 2 12 2 12s3.5 7 10 7a10 10 0 0 0 4-.8"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+      <symbol id="i-login" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></symbol>
+      <symbol id="i-user-plus" viewBox="0 0 24 24"><path d="M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.5 6.2 3.8 9.5 10 10-6.2.5-9.5 3.8-10 10-.5-6.2-3.8-9.5-10-10 6.2-.5 9.5-3.8 10-10Z"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.8v.2"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.2v.2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5 5-5"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="auth-topbar">
+    <a class="brand" href="/" aria-label="知屿学务首页">
+      <img class="brand-mark" src="/assets/favicon.svg" alt="" width="40" height="40">
+      <span><span class="brand-name">知屿学务</span><span class="brand-sub">ZHIYU · LEARNING IN BLOOM</span></span>
+    </a>
+    <a class="auth-home" href="/">
+      <svg class="icon" aria-hidden="true"><use href="#i-left"/></svg> 返回知屿首页
+    </a>
+  </header>
+
+  <main class="auth-shell" id="authShell" data-mode="login">
+    <aside class="auth-story" aria-label="知屿学务欢迎辞">
+      <span class="story-sun" aria-hidden="true"></span>
+      <span class="story-orbit" aria-hidden="true"></span>
+      <span class="story-blob" aria-hidden="true"></span>
+      <svg class="story-star s1 icon" aria-hidden="true"><use href="#i-spark"/></svg>
+      <svg class="story-star s2 icon" aria-hidden="true"><use href="#i-spark"/></svg>
+      <a class="story-brand" href="/" aria-label="知屿学务">
+        <img src="/assets/favicon.svg" alt="" width="40" height="40">
+        <span><strong>知屿学务</strong><small>ZHIYU · LEARNING IN BLOOM</small></span>
+      </a>
+      <div class="story-copy">
+        <p class="eyebrow">WELCOME ASHORE</p>
+        <h1>回到你熟悉的岸边，<br><span>继续向前。</span></h1>
+        <p>每一次登录，都是回到成长的现场。你的学务空间，已经为你亮起一盏灯。</p>
+        <div class="story-signature">不疾不徐，自有回响。</div>
+      </div>
+      <div class="story-foot" aria-hidden="true">
+        <span>记录 · 看见 · 成长</span>
+        <span class="foot-dots"><i></i><i></i><i></i></span>
+      </div>
+    </aside>
+
+    <section class="auth-panel" aria-labelledby="authTitle">
+      <div class="auth-head">
+        <p class="eyebrow">ZHIYU MEMBERSHIP</p>
+        <h2 id="authTitle">欢迎回到知屿</h2>
+        <p id="authLead">使用手机号和密码登录，继续你的学务旅程。</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist" aria-label="登录或注册">
+        <button class="auth-tab" type="button" id="tabLogin" role="tab" aria-selected="true" aria-controls="loginForm">
+          <svg class="icon" aria-hidden="true"><use href="#i-login"/></svg> 登录
+        </button>
+        <button class="auth-tab" type="button" id="tabRegister" role="tab" aria-selected="false" aria-controls="registerForm" tabindex="-1">
+          <svg class="icon" aria-hidden="true"><use href="#i-user-plus"/></svg> 注册
+        </button>
+      </div>
+
+      <div id="msg" class="auth-alert" role="alert" aria-live="polite" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span></span>
+      </div>
+
+      <form id="loginForm" class="auth-form" role="tabpanel" aria-labelledby="tabLogin" novalidate>
+        <div class="form-field" id="loginPhoneField">
+          <div class="field-head"><label class="field-label" for="loginPhone">手机号</label><span class="field-hint">与注册时填写的一致</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="请输入手机号" required aria-describedby="loginPhoneError">
+          </div>
+          <span class="field-error" id="loginPhoneError"></span>
+        </div>
+        <div class="form-field" id="loginPasswordField">
+          <div class="field-head"><label class="field-label" for="loginPassword">密码</label><span class="field-hint">区分大小写</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-lock"/></svg>
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" maxlength="72" placeholder="请输入登录密码" required aria-describedby="loginPasswordError">
+            <button class="input-action" type="button" data-toggle-password="loginPassword" aria-label="显示密码" aria-pressed="false">
+              <svg class="icon eye-on" aria-hidden="true"><use href="#i-eye"/></svg><svg class="icon eye-off" aria-hidden="true"><use href="#i-eye-off"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="loginPasswordError"></span>
+        </div>
+        <button class="btn btn-primary btn-block auth-submit" id="loginSubmit" type="submit">
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <span class="submit-label">进入学务台</span>
+          <svg class="icon icon-arrow submit-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+      </form>
+
+      <form id="registerForm" class="auth-form" role="tabpanel" aria-labelledby="tabRegister" novalidate hidden>
+        <div class="form-field" id="regStudentNoField">
+          <div class="field-head"><label class="field-label" for="regStudentNo">学号</label><span class="field-hint">创建后不可修改，最多 32 个字符</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-id"/></svg>
+            <input id="regStudentNo" name="studentNo" type="text" autocomplete="username" maxlength="32" placeholder="请输入你的学生编号" required aria-describedby="regStudentNoError">
+          </div>
+          <span class="field-error" id="regStudentNoError"></span>
+        </div>
+        <div class="form-field" id="regPhoneField">
+          <div class="field-head"><label class="field-label" for="regPhone">手机号</label><span class="field-hint">之后用它登录</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <input id="regPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="请输入常用手机号" required aria-describedby="regPhoneError">
+          </div>
+          <span class="field-error" id="regPhoneError"></span>
+        </div>
+        <div class="form-field" id="regPasswordField">
+          <div class="field-head"><label class="field-label" for="regPassword">设置密码</label><span class="field-hint">区分大小写 · 最多 72 个字符</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-lock"/></svg>
+            <input id="regPassword" name="password" type="password" autocomplete="new-password" maxlength="72" placeholder="设置一个属于你的密码" required aria-describedby="regPasswordError passwordQualityText">
+            <button class="input-action" type="button" data-toggle-password="regPassword" aria-label="显示密码" aria-pressed="false">
+              <svg class="icon eye-on" aria-hidden="true"><use href="#i-eye"/></svg><svg class="icon eye-off" aria-hidden="true"><use href="#i-eye-off"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="regPasswordError"></span>
+          <div class="password-quality" id="regPasswordQuality" data-score="0" aria-hidden="true"><span class="quality-dots"><i></i><i></i><i></i></span><span id="passwordQualityText">不限制复杂格式，适合自己、记得住就好</span></div>
+        </div>
+        <div class="form-field" id="regConfirmField">
+          <div class="field-head"><label class="field-label" for="regConfirm">确认密码</label><span class="field-hint">再输入一次，避免笔误</span></div>
+          <div class="input-shell">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-shield"/></svg>
+            <input id="regConfirm" name="confirmPassword" type="password" autocomplete="new-password" maxlength="72" placeholder="请再次输入密码" required aria-describedby="regConfirmError">
+            <button class="input-action" type="button" data-toggle-password="regConfirm" aria-label="显示密码" aria-pressed="false">
+              <svg class="icon eye-on" aria-hidden="true"><use href="#i-eye"/></svg><svg class="icon eye-off" aria-hidden="true"><use href="#i-eye-off"/></svg>
+            </button>
+          </div>
+          <span class="field-error" id="regConfirmError"></span>
+        </div>
+        <button class="btn btn-primary btn-block auth-submit" id="registerSubmit" type="submit">
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <span class="submit-label">创建账号并进入学务台</span>
+          <svg class="icon icon-arrow submit-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+      </form>
+
+      <p class="auth-switch" id="loginSwitch">还没有学生账号？<button type="button" data-switch-mode="register">立即创建</button></p>
+      <p class="auth-switch" id="registerSwitch" hidden>已经有账号了？<button type="button" data-switch-mode="login">直接登录</button></p>
+      <p class="auth-trust"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>同源会话保护，页面不保存你的登录密码</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f352c">
+  <meta name="description" content="知屿学务管理控制台：查看学情全景，管理学生档案、学业成绩与学生登录密码。">
+  <title>知屿学务｜管理控制台</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/assets/admin.css?v=20261223b">
+  <script src="/assets/admin.js?v=20261223c" defer></script>
+</head>
+<body class="admin-body">
+  <a class="skip-link" href="#adminMain">跳到主要内容</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11m6 9V4m6 16v-6m5 6H2"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 4.8 4.8"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8.3A7 7 0 0 1 19.7 11M17.9 15.7A7 7 0 0 1 4.3 13"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="5"/><path d="m11.5 11.5 8-8M16 7l2 2M19 4l2 2"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v5M14 11v5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.6 5.1A10.4 10.4 0 0 1 12 5c6.4 0 10 7 10 7a16 16 0 0 1-2.3 3.4M6.2 6.4A16 16 0 0 0 2 12s3.6 7 10 7c1.4 0 2.7-.3 3.9-.8M10 10a3 3 0 0 0 4 4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.2 4.2L19 6.5"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19Z"/><path d="M12 9v5M12 17.2v.2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8 7h7M8 11h5"/></symbol>
+      <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-9M15 6h6v6"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.5 6.2 3.8 9.5 10 10-6.2.5-9.5 3.8-10 10-.5-6.2-3.8-9.5-10-10 6.2-.5 9.5-3.8 10-10Z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.2v.1"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- 启动时的会话核验 -->
+  <div id="adminBoot" class="admin-boot" role="status" aria-live="polite">
+    <div class="boot-emblem"><img src="/assets/favicon.svg" alt="" width="52" height="52"></div>
+    <strong>知屿学务</strong>
+    <span>正在核验管理会话<span class="boot-dots" aria-hidden="true">···</span></span>
+  </div>
+
+  <!-- 管理端登录 -->
+  <div id="adminLoginView" class="ad-gate" hidden>
+    <div class="gate-halo gate-halo-a" aria-hidden="true"></div>
+    <div class="gate-halo gate-halo-b" aria-hidden="true"></div>
+    <div class="gate-frame">
+      <section class="gate-story" aria-labelledby="gateHeadline">
+        <div class="gate-story-top">
+          <a href="/" class="gate-brand" aria-label="返回知屿学务首页">
+            <img src="/assets/favicon.svg" alt="" width="44" height="44">
+            <span><strong>知屿学务</strong><small>ZHIYU · ADMIN CONSOLE</small></span>
+          </a>
+          <span class="gate-edition">管理端 · <b>2026</b></span>
+        </div>
+        <div class="gate-story-copy">
+          <p class="gate-eyebrow"><i></i>A WIDER VIEW OF LEARNING</p>
+          <h1 id="gateHeadline">从一份档案，<br>看见整片<span>成长的海。</span></h1>
+          <p class="gate-story-lead">把繁杂的学务整理成清晰的脉络。让每一次录入、每一份成绩、每一个名字，都准确抵达它该在的位置。</p>
+        </div>
+        <ul class="gate-principles" aria-label="后台能力">
+          <li><span><svg class="icon"><use href="#i-book"/></svg></span><div><strong>全景学务</strong><small>名册、班级、成绩同屏洞察</small></div></li>
+          <li><span><svg class="icon"><use href="#i-edit"/></svg></span><div><strong>细致管理</strong><small>档案录入、更新与密码重置</small></div></li>
+          <li><span><svg class="icon"><use href="#i-shield"/></svg></span><div><strong>角色守护</strong><small>管理员与学生会话各司其职</small></div></li>
+        </ul>
+        <div class="gate-story-foot"><span>记录 · 洞察 · 守护</span><span>CONSOLE / 01</span></div>
+      </section>
+
+      <section class="gate-panel" aria-labelledby="gateWelcome">
+        <div class="gate-panel-head"><span class="gate-status"><i></i>管理入口</span><span class="gate-code">SECURE SIGN IN</span></div>
+        <div class="gate-welcome">
+          <p class="gate-kicker">WELCOME BACK</p>
+          <h2 id="gateWelcome">欢迎回来，<em>管理员。</em></h2>
+          <p>输入管理员账号与密码，继续今天的学务工作。</p>
+        </div>
+        <div id="loginNotice" class="gate-notice" role="status" hidden></div>
+        <form id="adminLoginForm" class="gate-form" novalidate>
+          <div class="gate-field">
+            <label for="adminUsername">管理员账号</label>
+            <div class="gate-input">
+              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+              <input id="adminUsername" name="username" type="text" maxlength="64" placeholder="请输入管理员账号" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="adminUsernameHint">
+              <span class="gate-field-mark" aria-hidden="true"></span>
+            </div>
+            <small id="adminUsernameHint" class="gate-field-hint">请输入管理员账号</small>
+          </div>
+          <div class="gate-field">
+            <div class="gate-label-row"><label for="adminPassword">登录密码</label><span>区分大小写</span></div>
+            <div class="gate-input">
+              <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+              <input id="adminPassword" name="password" type="password" maxlength="64" placeholder="请输入管理员密码" autocomplete="current-password" required aria-describedby="adminPasswordHint">
+              <button type="button" class="password-toggle" data-toggle-password="adminPassword" aria-label="显示密码" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button>
+            </div>
+            <small id="adminPasswordHint" class="gate-field-hint">请输入管理员密码</small>
+          </div>
+          <div id="loginFormError" class="gate-form-error" role="alert" hidden></div>
+          <button id="adminLoginSubmit" type="submit" class="gate-submit">
+            <span class="submit-label">进入管理控制台</span>
+            <span class="submit-spinner" aria-hidden="true"></span>
+            <svg class="icon submit-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </form>
+        <div class="gate-trust"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>同源加密会话保护，仅限授权的教务管理员进入</span></div>
+        <div class="gate-links">
+          <a href="/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>返回知屿门户</a>
+          <span>学生请前往 <a href="/login.html">学生登录</a></span>
+        </div>
+      </section>
+    </div>
+    <p class="gate-copyright">© 2026 知屿学务 · 让每一份成长都有迹可循</p>
+  </div>
+
+  <!-- 管理控制台 -->
+  <div id="adminApp" class="admin-app" hidden>
+    <aside class="ad-rail" aria-label="管理导航">
+      <a class="rail-brand" href="/" aria-label="知屿学务门户">
+        <img src="/assets/favicon.svg" alt="" width="42" height="42">
+        <span><strong>知屿学务</strong><small>ZHIYU · ADMIN</small></span>
+      </a>
+
+      <div class="rail-section">
+        <p class="rail-caption">工作台 <span>WORKSPACE</span></p>
+        <nav class="rail-nav" aria-label="后台功能">
+          <button type="button" class="rail-link is-active" data-view="overview" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span>学务总览</span><i class="rail-link-mark"></i>
+          </button>
+          <button type="button" class="rail-link" data-view="students">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>学生档案</span><b id="railStudentCount">—</b>
+          </button>
+          <button type="button" class="rail-link" data-view="insights">
+            <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span>学情洞察</span><i class="rail-link-mark"></i>
+          </button>
+        </nav>
+      </div>
+
+      <div class="rail-note">
+        <span class="rail-note-spark"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+        <p>清晰的记录，<br>是每一次认真成长的<br>回声。</p>
+        <small>ADMIN'S NOTE</small>
+        <span class="rail-note-ring" aria-hidden="true"></span>
+      </div>
+
+      <div class="rail-foot">
+        <div class="rail-profile">
+          <span class="rail-avatar" id="railAvatar" aria-hidden="true">管</span>
+          <div><strong id="railName">系统管理员</strong><small>@<span id="railUsername">admin</span></small></div>
+        </div>
+        <button type="button" id="adminLogoutBtn" class="rail-logout" aria-label="退出管理后台" title="退出登录"><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg></button>
+      </div>
+    </aside>
+
+    <div class="ad-main">
+      <header class="ad-topbar">
+        <div class="topbar-crumbs">
+          <span class="topbar-home">管理控制台</span>
+          <span class="topbar-slash" aria-hidden="true">/</span>
+          <strong id="topbarTitle">学务总览</strong>
+        </div>
+        <div class="topbar-actions">
+          <span class="sync-state" id="syncState"><i></i><span id="syncText">正在同步…</span></span>
+          <button type="button" id="refreshButton" class="topbar-refresh" title="从数据库重新读取学生档案" aria-label="刷新学生档案">
+            <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg><span>刷新</span>
+          </button>
+          <a class="topbar-portal" href="/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>返回门户</span></a>
+        </div>
+      </header>
+
+      <div id="connectionBanner" class="connection-banner" role="alert" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+        <span id="connectionMessage">暂时无法同步学生档案。</span>
+        <button type="button" id="retryButton" class="text-button">重新连接</button>
+      </div>
+
+      <main id="adminMain" class="admin-content" tabindex="-1">
+        <!-- 学务总览 -->
+        <section id="view-overview" class="ad-view is-active" data-view-panel="overview" aria-labelledby="overviewHeading">
+          <header class="view-head">
+            <div>
+              <p class="view-kicker"><i></i>COMMAND CENTER <span>·</span> 学务总览</p>
+              <h1 id="overviewHeading"><span id="greetingPrefix">你好</span>，管理员<span class="title-dot">。</span></h1>
+              <p class="view-lead">每一个数字背后，都是一个正在成长的名字。<span id="todayLabel"></span></p>
+            </div>
+            <div class="view-head-actions">
+              <button type="button" class="ad-btn ad-btn-quiet" data-view-jump="students"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>查看全部档案</button>
+              <button type="button" class="ad-btn ad-btn-sun" data-action="create"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>录入新学生</button>
+            </div>
+          </header>
+
+          <div class="kpi-grid" aria-label="学务关键指标">
+            <article class="kpi-card kpi-mint">
+              <div class="kpi-top"><span class="kpi-label">在册学生</span><span class="kpi-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span></div>
+              <p class="kpi-value"><strong id="statTotal">—</strong><span>人</span></p>
+              <p class="kpi-note" id="statTotalNote">来自真实学籍数据库</p>
+              <span class="kpi-deco" aria-hidden="true"></span>
+            </article>
+            <article class="kpi-card kpi-sun">
+              <div class="kpi-top"><span class="kpi-label">覆盖班级</span><span class="kpi-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span></div>
+              <p class="kpi-value"><strong id="statClasses">—</strong><span>个</span></p>
+              <p class="kpi-note" id="statClassesNote">按档案中的班级字段汇总</p>
+              <span class="kpi-deco" aria-hidden="true"></span>
+            </article>
+            <article class="kpi-card kpi-lilac">
+              <div class="kpi-top"><span class="kpi-label">综合平均分</span><span class="kpi-icon"><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg></span></div>
+              <p class="kpi-value"><strong id="statAverage">—</strong><span>分</span></p>
+              <p class="kpi-note" id="statAverageNote">只统计已录入的成绩</p>
+              <span class="kpi-deco" aria-hidden="true"></span>
+            </article>
+            <article class="kpi-card kpi-rose">
+              <div class="kpi-top"><span class="kpi-label">待关注同学</span><span class="kpi-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span></div>
+              <p class="kpi-value"><strong id="statAttention">—</strong><span>人</span></p>
+              <p class="kpi-note" id="statAttentionNote">已录成绩低于 60 分</p>
+              <span class="kpi-deco" aria-hidden="true"></span>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <div class="overview-primary">
+              <article class="ad-card distribution-card">
+                <header class="card-head">
+                  <div><p class="card-eyebrow">SCORE LANDSCAPE</p><h2>成绩分布</h2><p>看清每一个分段，而不只是一个平均分。</p></div>
+                  <span class="soft-chip"><i></i>随档案实时计算</span>
+                </header>
+                <div id="overviewDistribution" class="dist-list"></div>
+                <footer class="card-foot-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>空白成绩不计入均分；0 分是有效成绩，归入“待提升”。</span></footer>
+              </article>
+
+              <article class="ad-card pulse-card">
+                <header class="card-head">
+                  <div><p class="card-eyebrow">CLASS PULSE</p><h2>班级晴雨表</h2><p>用同一把尺子，看见各班的学习节奏。</p></div>
+                  <button type="button" class="text-link" data-view-jump="insights">深入洞察<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                </header>
+                <div id="classPulseOverview" class="pulse-list"></div>
+              </article>
+            </div>
+
+            <article class="ad-card recent-card">
+              <header class="card-head">
+                <div><p class="card-eyebrow">RECENT ARRIVALS</p><h2>最近入档</h2><p>最新加入知屿的学生档案。</p></div>
+                <button type="button" class="round-link" data-view-jump="students" aria-label="查看全部学生档案" title="查看全部档案"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </header>
+              <div id="recentList" class="recent-list"></div>
+              <div class="recent-foot"><span class="recent-foot-dots"><i></i><i></i><i></i></span><span>数据直连 · 同源更新</span></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 学生档案 -->
+        <section id="view-students" class="ad-view" data-view-panel="students" aria-labelledby="studentsHeading" hidden>
+          <header class="view-head">
+            <div>
+              <p class="view-kicker"><i></i>STUDENT DIRECTORY <span>·</span> 学生档案</p>
+              <h1 id="studentsHeading"><span class="title-clause">把每一个名字，</span><span class="title-accent">照料妥帖。</span></h1>
+              <p class="view-lead">查询、录入、编辑与维护学生学籍。每一次修改，都直接写入真实的课堂名册。</p>
+            </div>
+            <div class="view-head-actions">
+              <button type="button" id="exportButton" class="ad-btn ad-btn-quiet"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>导出当前结果</span></button>
+              <button type="button" class="ad-btn ad-btn-sun" data-action="create"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>录入新学生</button>
+            </div>
+          </header>
+
+          <article class="ad-card directory-card">
+            <header class="directory-head">
+              <div><p class="card-eyebrow">THE ROSTER</p><h2>学生名册 <span id="rosterTotalBadge" class="count-badge">0</span></h2><p id="rosterResultMeta">正在读取学籍数据库…</p></div>
+              <div class="directory-tools">
+                <div class="roster-search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="studentSearch">搜索学生档案</label><input id="studentSearch" type="search" placeholder="搜索姓名、学号或手机号…" autocomplete="off" spellcheck="false"></div>
+                <button type="button" id="clearFilters" class="toolbar-clear" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>重置筛选</button>
+              </div>
+            </header>
+            <div class="filter-row" aria-label="学生档案筛选与排序">
+              <div class="filter-select"><label class="sr-only" for="classFilter">按班级筛选</label><select id="classFilter"><option value="">全部班级</option></select><svg class="icon select-chevron" aria-hidden="true"><use href="#i-chevron-right"/></svg></div>
+              <div class="filter-select"><label class="sr-only" for="genderFilter">按性别筛选</label><select id="genderFilter"><option value="">全部性别</option><option value="1">男生</option><option value="2">女生</option><option value="0">未填写</option></select><svg class="icon select-chevron" aria-hidden="true"><use href="#i-chevron-right"/></svg></div>
+              <div class="filter-select"><label class="sr-only" for="scoreFilter">按成绩分段筛选</label><select id="scoreFilter"><option value="">全部成绩</option><option value="excellent">优秀 · 90 分及以上</option><option value="good">良好 · 80–89 分</option><option value="pass">合格 · 60–79 分</option><option value="attention">待提升 · 低于 60 分</option><option value="missing">暂未录入成绩</option></select><svg class="icon select-chevron" aria-hidden="true"><use href="#i-chevron-right"/></svg></div>
+              <div class="filter-select sort-select"><label class="sr-only" for="sortSelect">排序方式</label><select id="sortSelect"><option value="id-asc">录入顺序 · 先入先排</option><option value="id-desc">录入顺序 · 最新优先</option><option value="score-desc">学业成绩 · 从高到低</option><option value="score-asc">学业成绩 · 从低到高</option><option value="name-asc">学生姓名 · A → Z</option></select><svg class="icon select-chevron" aria-hidden="true"><use href="#i-chevron-right"/></svg></div>
+            </div>
+
+            <div id="rosterLoading" class="roster-loading" role="status" aria-live="polite" hidden><span class="loading-ring"></span><span>正在同步学生档案…</span></div>
+            <div id="rosterEmpty" class="roster-empty" hidden>
+              <span class="empty-art"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+              <h3 id="emptyTitle">还没有找到学生</h3><p id="emptyMessage">换一个关键词，或调整筛选条件再试试。</p>
+              <button type="button" id="emptyAction" class="ad-btn ad-btn-quiet">清空筛选条件</button>
+            </div>
+            <div id="rosterTableWrap" class="table-wrap">
+              <table class="admin-table">
+                <thead><tr><th scope="col">学生 / 学号</th><th scope="col">性别</th><th scope="col">班级</th><th scope="col">联系电话</th><th scope="col">学业成绩</th><th scope="col">登录状态</th><th scope="col"><span class="sr-only">档案操作</span></th></tr></thead>
+                <tbody id="studentTableBody"></tbody>
+              </table>
+            </div>
+            <div id="rosterMobile" class="roster-mobile"></div>
+            <footer id="rosterFooter" class="roster-footer">
+              <p id="rosterPageInfo">正在载入…</p>
+              <div class="pagination"><button type="button" id="pagePrev" class="page-arrow" aria-label="上一页"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><div id="pageButtons" class="page-buttons"></div><button type="button" id="pageNext" class="page-arrow" aria-label="下一页"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
+            </footer>
+          </article>
+        </section>
+
+        <!-- 学情洞察 -->
+        <section id="view-insights" class="ad-view" data-view-panel="insights" aria-labelledby="insightsHeading" hidden>
+          <header class="view-head">
+            <div>
+              <p class="view-kicker"><i></i>LEARNING SIGNALS <span>·</span> 学情洞察</p>
+              <h1 id="insightsHeading">从数字里，<span class="title-accent">读懂成长。</span></h1>
+              <p class="view-lead">不为排名，而为发现。让分数段的起伏与班级的节奏，成为下一次教学的温柔线索。</p>
+            </div>
+            <div class="view-head-actions"><button type="button" class="ad-btn ad-btn-quiet" data-view-jump="students"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>返回学生名册</button></div>
+          </header>
+
+          <div class="insight-grid">
+            <article class="ad-card insight-score">
+              <header class="card-head"><div><p class="card-eyebrow">THE LEARNING PULSE</p><h2>综合学情画像</h2><p>所有已录入成绩汇聚成此刻的学习切面。</p></div><span class="soft-chip soft-chip-sun"><i></i>仅统计有效成绩</span></header>
+              <div class="score-hero">
+                <div id="scoreRing" class="score-ring"><div><span>综合平均分</span><strong id="insightAverage">—</strong><small>满分 100</small></div></div>
+                <div class="score-story"><span id="insightBadge" class="score-badge">数据读取中</span><h3 id="insightHeadline">正在整理这一页学情…</h3><p id="insightSummary">所有指标都来自最近一次同步的学生档案。</p><div class="score-mini"><div><strong id="insightRecorded">—</strong><span>已录成绩</span></div><div><strong id="insightExcellent">—</strong><span>优秀人数</span></div><div><strong id="insightPassRate">—</strong><span>合格及率</span></div></div></div>
+              </div>
+              <div id="detailDistribution" class="dist-list dist-list-detail"></div>
+              <footer class="card-foot-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>合格率 = 已录成绩中达到 60 分及以上的人数占比；暂无成绩的同学不计入分母。</span></footer>
+            </article>
+
+            <div class="insight-side">
+              <article class="insight-note leader-note">
+                <span class="insight-note-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+                <p class="card-eyebrow">CLASS LEADER</p><h2>班级领跑</h2>
+                <div id="classLeader" class="leader-body"></div>
+                <span class="insight-note-ring" aria-hidden="true"></span>
+              </article>
+              <article class="insight-note care-note">
+                <span class="insight-note-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+                <p class="card-eyebrow">CARE LIST</p><h2>需要被看见</h2>
+                <div id="attentionList" class="attention-list"></div>
+                <p class="insight-note-foot">低于 60 分的已录成绩会被列在这里，0 分同样值得被关注。</p>
+              </article>
+              <article class="insight-note coverage-note">
+                <div class="coverage-head"><div><p class="card-eyebrow">RECORD COVERAGE</p><h2>成绩记录覆盖</h2></div><strong id="coveragePercent">—</strong></div>
+                <div class="coverage-track"><span id="coverageBar"></span></div>
+                <p id="coverageText">正在统计…</p>
+              </article>
+            </div>
+          </div>
+
+          <article class="ad-card compare-card">
+            <header class="card-head"><div><p class="card-eyebrow">CLASS COMPARISON</p><h2>班级学情对照</h2><p>人数、均分与最高分，在同一张表里清晰呈现。</p></div><span class="soft-chip"><i></i>同口径对比</span></header>
+            <div class="compare-wrap"><table class="compare-table"><thead><tr><th>班级</th><th>在册人数</th><th>已录成绩</th><th>班级均分</th><th>最高分</th><th>合格率</th></tr></thead><tbody id="classCompareBody"></tbody></table></div>
+            <footer class="card-foot-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>班级均分与合格率仅基于已录入成绩，未录成绩的同学不按 0 分计算。</span></footer>
+          </article>
+        </section>
+      </main>
+      <footer class="ad-footer"><span>© 2026 知屿学务 · 管理控制台</span><span>真实学籍数据 · 同源更新 · 角色隔离</span></footer>
+    </div>
+  </div>
+
+  <!-- 录入 / 编辑学生 -->
+  <div id="studentEditorModal" class="ad-modal" hidden>
+    <div class="ad-modal-backdrop" data-close-modal></div>
+    <section class="ad-dialog editor-dialog" role="dialog" aria-modal="true" aria-labelledby="editorTitle" aria-describedby="editorSubtitle">
+      <header class="dialog-head">
+        <span class="dialog-mark"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></span>
+        <div><p class="card-eyebrow" id="editorEyebrow">NEW STUDENT</p><h2 id="editorTitle">录入新学生</h2><p id="editorSubtitle">填写学籍信息，让一个新名字加入真实的名册。</p></div>
+        <button type="button" class="dialog-close" data-close-modal aria-label="关闭学生表单"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <form id="studentEditorForm" class="editor-form" novalidate>
+        <div id="editorError" class="form-alert" role="alert" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span></span></div>
+        <div class="editor-grid">
+          <div class="form-field"><label for="editorStudentNo">学号 <em>*</em></label><input id="editorStudentNo" name="studentNo" type="text" maxlength="32" placeholder="例如 20261222004" autocomplete="off" spellcheck="false" required aria-describedby="editorStudentNoHint"><small id="editorStudentNoHint">1–32 个字符，须在名册中唯一</small></div>
+          <div class="form-field"><label for="editorName">姓名 <em>*</em></label><input id="editorName" name="name" type="text" maxlength="64" placeholder="学生真实姓名" autocomplete="off" required aria-describedby="editorNameHint"><small id="editorNameHint">最多 64 个字符</small></div>
+          <div class="form-field"><label for="editorGender">性别 <em>*</em></label><div class="form-select"><select id="editorGender" name="gender" required><option value="1">男生</option><option value="2">女生</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></div><small>将用于学情分布统计</small></div>
+          <div class="form-field"><label for="editorClassId">班级编号 <em>*</em></label><input id="editorClassId" name="classId" type="number" inputmode="numeric" min="1" max="9999" step="1" placeholder="例如 1" list="classSuggestions" required aria-describedby="editorClassHint"><datalist id="classSuggestions"></datalist><small id="editorClassHint">1–9999 的整数；1 代表 1 班</small></div>
+          <div class="form-field"><label for="editorPhone">联系电话</label><input id="editorPhone" name="phone" type="tel" maxlength="20" placeholder="例如 13800000006" autocomplete="off" aria-describedby="editorPhoneHint"><small id="editorPhoneHint">可留空；填写时不可与其他学生重复</small></div>
+          <div class="form-field"><label for="editorScore">学业成绩</label><input id="editorScore" name="score" type="number" inputmode="decimal" min="0" max="100" step="0.01" placeholder="可留空，表示暂未录入" aria-describedby="editorScoreHint"><small id="editorScoreHint">0–100 分，可带小数；0 分是有效成绩</small></div>
+          <div class="form-field form-field-wide" id="editorPasswordGroup"><label for="editorPassword">初始登录密码 <span>选填</span></label><div class="form-password"><input id="editorPassword" name="password" type="password" minlength="8" maxlength="64" placeholder="留空则暂不开放学生端登录" autocomplete="new-password" aria-describedby="editorPasswordHint"><button type="button" class="password-toggle" data-toggle-password="editorPassword" aria-label="显示初始密码" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button></div><small id="editorPasswordHint">8–64 位。填写后，学生可用手机号与这个密码登录；之后可单独重置。</small></div>
+          <div class="form-field form-field-wide edit-password-note" id="editorPasswordEditNote" hidden><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><span>已有登录密码不会因编辑档案而改变。如需修改，请使用名册中的“重置密码”。</span></div>
+        </div>
+        <footer class="dialog-footer"><button type="button" class="ad-btn ad-btn-quiet" data-close-modal>取消</button><button type="submit" id="editorSubmit" class="ad-btn ad-btn-primary"><span class="btn-label">保存并录入名册</span><span class="btn-spinner" aria-hidden="true"></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></footer>
+      </form>
+    </section>
+  </div>
+
+  <!-- 重置学生密码 -->
+  <div id="resetPasswordModal" class="ad-modal" hidden>
+    <div class="ad-modal-backdrop" data-close-modal></div>
+    <section class="ad-dialog reset-dialog" role="dialog" aria-modal="true" aria-labelledby="resetTitle" aria-describedby="resetSubtitle">
+      <header class="dialog-head">
+        <span class="dialog-mark dialog-mark-sun"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg></span>
+        <div><p class="card-eyebrow">PASSWORD RESET</p><h2 id="resetTitle">重置学生登录密码</h2><p id="resetSubtitle">为学生设置一个新的登录密码。</p></div>
+        <button type="button" class="dialog-close" data-close-modal aria-label="关闭密码重置"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <form id="resetPasswordForm" class="reset-form" novalidate>
+        <div class="target-snippet"><span id="resetTargetAvatar" class="student-avatar tone-0">学</span><div><strong id="resetTargetName">学生</strong><small id="resetTargetNo">学号</small></div><span class="target-tag">重置对象</span></div>
+        <div id="resetError" class="form-alert" role="alert" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span></span></div>
+        <div class="form-field"><label for="resetPassword">新密码</label><div class="form-password"><input id="resetPassword" type="password" minlength="8" maxlength="64" placeholder="设置 8–64 位新密码" autocomplete="new-password" required aria-describedby="resetPasswordHint"><button type="button" class="password-toggle" data-toggle-password="resetPassword" aria-label="显示新密码" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button></div><small id="resetPasswordHint">建议混合字母、数字与符号，避免使用容易猜测的密码。</small></div>
+        <div class="form-field"><label for="resetConfirm">确认新密码</label><div class="form-password"><input id="resetConfirm" type="password" minlength="8" maxlength="64" placeholder="再输入一次新密码" autocomplete="new-password" required><button type="button" class="password-toggle" data-toggle-password="resetConfirm" aria-label="显示确认密码" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button></div><small id="resetMatchHint">两次输入需要完全一致</small></div>
+        <div class="reset-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>新密码将使用 BCrypt 加密保存；请通过可靠方式告知学生本人。</span></div>
+        <footer class="dialog-footer"><button type="button" class="ad-btn ad-btn-quiet" data-close-modal>取消</button><button type="submit" id="resetSubmit" class="ad-btn ad-btn-primary"><span class="btn-label">确认重置密码</span><span class="btn-spinner" aria-hidden="true"></span><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg></button></footer>
+      </form>
+    </section>
+  </div>
+
+  <!-- 删除确认 -->
+  <div id="deleteStudentModal" class="ad-modal" hidden>
+    <div class="ad-modal-backdrop" data-close-modal></div>
+    <section class="ad-dialog delete-dialog" role="alertdialog" aria-modal="true" aria-labelledby="deleteTitle" aria-describedby="deleteSubtitle">
+      <header class="dialog-head">
+        <span class="dialog-mark dialog-mark-danger"><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></span>
+        <div><p class="card-eyebrow">REMOVE RECORD</p><h2 id="deleteTitle">删除这份学生档案？</h2><p id="deleteSubtitle">此操作会立即写入数据库，删除后无法恢复。</p></div>
+        <button type="button" class="dialog-close" data-close-modal aria-label="关闭删除确认"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="delete-body">
+        <div class="target-snippet"><span id="deleteTargetAvatar" class="student-avatar tone-1">学</span><div><strong id="deleteTargetName">学生</strong><small id="deleteTargetNo">学号</small></div><span class="target-tag">将被删除</span></div>
+        <p>该学生的学号、姓名、班级、电话、成绩与登录密码会一并移除。请确认确实不再需要保留这份档案。</p>
+      </div>
+      <footer class="dialog-footer"><button type="button" class="ad-btn ad-btn-quiet" data-close-modal>先保留档案</button><button type="button" id="deleteConfirmButton" class="ad-btn ad-btn-danger-confirm"><span class="btn-label">确认永久删除</span><span class="btn-spinner" aria-hidden="true"></span><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button></footer>
+    </section>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
