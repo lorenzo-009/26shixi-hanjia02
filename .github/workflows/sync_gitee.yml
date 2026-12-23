@@ -18,20 +18,21 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
           set -e
-          code=$(curl -s -o /dev/null -w "%{http_code}" "https://gitee.com/api/v5/repos/lorenzo_1/26shixi-hanjia02?access_token=${GITEE_TOKEN}")
+          code=$(curl -s -o /dev/null -w "%{http_code}" "https://gitee.com/api/v5/repos/lorenzo_l/26shixi-hanjia02?access_token=${GITEE_TOKEN}")
           if [ "$code" = "200" ]; then
             echo "Gitee 仓库已存在，跳过创建"
           elif [ "$code" = "404" ]; then
             echo "Gitee 仓库不存在，自动创建 26shixi-hanjia02 ..."
             curl -sf -X POST "https://gitee.com/api/v5/user/repos" \
-            -d "access_token=${GITEE_TOKEN}" \
-            -d "name=26shixi-hanjia02" \
-            -d "private=false" \
-            -d "auto_init=false" \
-            -d "description=实训Java MVC项目"
-            echo "✅ 已创建同名仓库"
+              -d "access_token=${GITEE_TOKEN}" \
+              -d "name=26shixi-hanjia02" \
+              -d "private=false" \
+              -d "auto_init=false" \
+              -d "description=实训Java MVC项目"
+            echo ""
+            echo "已创建同名仓库"
           else
-            echo "❌ 检查 Gitee 仓库失败（HTTP $code），请检查 GITEE_TOKEN 权限"
+            echo "检查 Gitee 仓库失败（HTTP $code），请检查 GITEE_TOKEN 权限"
             exit 1
           fi
 
@@ -40,7 +41,7 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
           set -e
-          git remote add gitee "https://lorenzo_1:${GITEE_TOKEN}@gitee.com/lorenzo_1/26shixi-hanjia02.git"
+          git remote add gitee "https://lorenzo_l:${GITEE_TOKEN}@gitee.com/lorenzo_l/26shixi-hanjia02.git"
           git push gitee "refs/heads/*:refs/heads/*" "refs/tags/*:refs/tags/*"
-          curl -s -X PATCH "https://gitee.com/api/v5/repos/lorenzo_1/26shixi-hanjia02" \
-          -d "access_token=${GITEE_TOKEN}" -d "default_branch=main" >/dev/null || true
+          curl -s -X PATCH "https://gitee.com/api/v5/repos/lorenzo_l/26shixi-hanjia02" \
+            -d "access_token=${GITEE_TOKEN}" -d "default_branch=main" > /dev/null || true
